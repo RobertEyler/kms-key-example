@@ -1,10 +1,16 @@
 {
   "name": "aws-kms",
   "module": "index.ts",
-  "type": "module",
+  "type": "commonjs",
   "private": true,
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/node": "^24.3.0",
+    "tsc": "^2.0.4",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "build": "rm -fr ./dist && tsc -p tsconfig.json",
+    "start": "node dist/index.js"
   },
   "peerDependencies": {
     "typescript": "^5"

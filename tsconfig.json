@@ -1,10 +1,12 @@
 {
   "compilerOptions": {
-    "target": "ESNext",
-    "module": "CommonJS", // 或 "CommonJS"
-    "moduleResolution": "node", // 必须改为node
+    "module": "CommonJS",   // 或者ESNext，但如果是ESNext，运行时要确保Node.js支持ESM，并且使用ESM方式运行
+    "moduleResolution": "node",
     "esModuleInterop": true,
-    "skipLibCheck": true,
-    "strict": true,
-  }
+    "outDir": "./dist",     // 指定输出目录
+    "sourceMap": true       // 可选，方便调试
+    // ... 其他配置
+  },
+  // "include": ["/**/*.ts"], // 根据实际情况调整
+  "exclude": ["node_modules", "**/*.spec.ts"]
 }
